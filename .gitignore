@@ -1,3 +1,8 @@
 *.exe
+*.dll
 *.obj
+*.lib
+*.hi
+*.o
+*.a
 input.*
