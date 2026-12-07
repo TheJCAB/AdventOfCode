@@ -2,6 +2,8 @@
 *.dll
 *.obj
 *.lib
+*.ilk
+*.pdb
 *.hi
 *.o
 *.a
